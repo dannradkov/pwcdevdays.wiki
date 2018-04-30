@@ -13,7 +13,7 @@ Scott Semyan, CSA Infra and Apps
 Jordan Radkov, CSA Infra and Apps
 
 ### Agenda:
-### 1.00 Mitch Denny - Keynote session
+### 11.00 Mitch Denny - Keynote session
 ### 14:00-14:30 A Quick Tour of the Azure Data Services
 ### 14:30-15:15 The Azure AI Platform or: I For One Welcome Our New Chatbot Overlords
 
